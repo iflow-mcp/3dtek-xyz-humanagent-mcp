@@ -1,5 +1,5 @@
 {
-  "name": "humanagent-mcp",
+  "name": "@iflow-mcp/3dtek-xyz-humanagent-mcp",
   "displayName": "HumanAgent MCP",
   "description": "MCP server for chatting with a human agent",
   "version": "0.0.22",
@@ -206,5 +206,8 @@
     "mockttp": "^4.2.1",
     "node-telegram-bot-api": "^0.67.0",
     "node-wav-player": "^1.0.0"
+  },
+  "bin": {
+    "iflow-mcp_3dtek-xyz-humanagent-mcp": "./dist/mcpStandalone.js"
   }
 }
